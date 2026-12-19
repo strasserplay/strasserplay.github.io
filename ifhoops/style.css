@@ -1,0 +1,6 @@
+/* Ifhoops pages: the site's layout (../style.css) in the app's colors */
+:root { --ink: #121212; --muted: #5E534B; --card: #FFFFFF; --pink: #FF4D9D; --lime: #C8F53C; }
+body { background: #FFE4D1; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.card { border: 3px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); border-radius: 18px; }
+.button { background: var(--lime); color: var(--ink); border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); }
+a { color: #1d4ed8; }
