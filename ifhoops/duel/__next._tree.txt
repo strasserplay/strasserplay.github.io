@@ -1,0 +1,4 @@
+:HL["/ifhoops/_next/static/chunks/3g2v5w8djzw7l.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"duel","h":96,"c":"$Q2"}]]
+0:{"b":"fGOmUQNxQWw0dffpITDAg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
